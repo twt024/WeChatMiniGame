@@ -1,0 +1,35 @@
+# WeChat Developer Tools local settings
+project.private.config.json
+
+# 跃球登塔 local and development-only files
+games/跃球登塔/project.config.json
+games/跃球登塔/.codex-handoff/
+games/跃球登塔/task_plan.md
+games/跃球登塔/findings.md
+games/跃球登塔/progress.md
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+temp/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
